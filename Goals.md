@@ -1,0 +1,5 @@
+## Future Goals
+ 
+ In the future, I want to continue my passion for learning languages. My dream is to travel around the world [teaching English in other countries](https://www.teachaway.com/teach-english-abroad). I'm currently studying Korean and would like to teach in Seoul, South Korea. I am very interested to see how this culture differs from my own, and how to two will clash when I visit.  
+ Another goal I have would to either be a writer, or an editor at a publishing company. A job where I can spend all day reading sounds like a dream come true. I admire so many authors for their ability to write, and I am able to learn so much through reading their work. Creating a bestselling novel would be the single greatest thing to ever happen to me, and I hope one day I will be able to achieve this.  
+![Seoul](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.timeout.com%2Fhong-kong%2Ftravel%2Fbest-things-to-do-seoul-south-korea&psig=AOvVaw2fXRFPiXwDe5RHBekiYxS_&ust=1620157252497000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCMDs8aGirvACFQAAAAAdAAAAABAD)
